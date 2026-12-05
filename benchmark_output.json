@@ -2,7 +2,7 @@
   "results": [
     {
       "name": "React 18",
-      "time": "0.0030"
+      "time": "0.0023"
     },
     {
       "name": "Next.js 14",
@@ -17,5 +17,5 @@
       "time": "0.0015"
     }
   ],
-  "lastUpdated": "12/4/2026, 11:45:57 PM"
+  "lastUpdated": "12/5/2026, 6:05:08 AM"
 }
