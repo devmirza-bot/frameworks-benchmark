@@ -2,20 +2,20 @@
   "results": [
     {
       "name": "React 18",
-      "time": "0.0024"
+      "time": "0.0029"
     },
     {
       "name": "Next.js 14",
-      "time": "0.0022"
+      "time": "0.0039"
     },
     {
       "name": "Next.js 13",
-      "time": "0.0014"
+      "time": "0.0028"
     },
     {
       "name": "Vue 3",
-      "time": "0.0014"
+      "time": "0.0020"
     }
   ],
-  "lastUpdated": "12/30/2026, 6:06:02 PM"
+  "lastUpdated": "12/30/2026, 11:37:37 PM"
 }
